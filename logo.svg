@@ -1,0 +1,15 @@
+<svg width="120" height="36" viewBox="0 0 120 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="34" height="34" rx="10" fill="url(#logoGradient)"/>
+  <path d="M10 12L14 12C15.1046 12 16 12.8954 16 14V22C16 23.1046 15.1046 24 14 24H10C8.89543 24 8 23.1046 8 22V14C8 12.8954 8.89543 12 10 12Z" fill="#06152A"/>
+  <path d="M22 11L26 11C27.1046 11 28 11.8954 28 13V23C28 24.1046 27.1046 25 26 25H22C20.8954 25 20 24.1046 20 23V13C20 11.8954 20.8954 11 22 11Z" fill="#06152A"/>
+  <path d="M6 14L14 18L22 14" stroke="#06152A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6 22L14 18L22 22" stroke="#06152A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="44" y="23" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Quantum</text>
+  <text x="94" y="23" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#67E8F9">3D</text>
+</svg>
